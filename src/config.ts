@@ -311,17 +311,6 @@ export const siteConfig = {
         "Built a full-stack website with application forms, payment integration, an events system, and an authenticated admin panel.",
       ],
     },
-    {
-      company: "UMass Pitch",
-      title: "Secretary",
-      dateRange: "Apr. 2026 - Present",
-      location: "Amherst, MA",
-      technologies: [],
-      links: [],
-      bullets: [
-        "Maintain meeting records, communicate updates to members, and help coordinate rehearsals, performances, and club activities.",
-      ],
-    },
   ],
   education: [
     {
