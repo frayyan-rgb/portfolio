@@ -261,17 +261,6 @@ export const siteConfig = {
       ],
     },
     {
-      company: "UMass Amherst Manning College of Information & Computer Sciences",
-      title: "Undergraduate Course Assistant, Object-Oriented Programming",
-      dateRange: "Dec. 2026 - Present",
-      location: "Amherst, MA",
-      technologies: [],
-      links: [],
-      bullets: [
-        "Assist students with object-oriented programming concepts and coursework alongside faculty and graduate teaching assistants.",
-      ],
-    },
-    {
       company: "UMass Amherst Information Technology",
       title: "IT Help Desk Assistant",
       dateRange: "Aug. 2026 - Present",
@@ -280,6 +269,17 @@ export const siteConfig = {
       links: [],
       bullets: [
         "Resolve laptop, operating system, malware, Wi-Fi, password, MFA, SPIRE, and Canvas issues for 10-15 people daily.",
+      ],
+    },
+    {
+      company: "UMass Amherst Manning College of Information & Computer Sciences",
+      title: "Undergraduate Course Assistant, Object-Oriented Programming",
+      dateRange: "Dec. 2026 - Present",
+      location: "Amherst, MA",
+      technologies: [],
+      links: [],
+      bullets: [
+        "Assist students with object-oriented programming concepts and coursework alongside faculty and graduate teaching assistants.",
       ],
     },
     {
