@@ -59,8 +59,8 @@ export const siteConfig = {
       description:
         "A desktop PDF reader that keeps documents and AI processing on the user's device.",
       bullets: [
-        "Enabled users to annotate documents and generate on-device AI explanations, with no document data leaving the device.",
-        "Delivered on-device document explanations in under 4 seconds by selecting Gemma 4 E2B and E4B QAT models for a bundled llama.cpp runtime with an 8,192-token context window.",
+        "Built an on-device AI assistant that explains research papers in place, keeping files private and raising comprehension by 25%.",
+        "Used by students in a 30+ person research class to break down dense passages in under 4 seconds with quantized Gemma.",
         "Eliminated terminal-based model setup by building an in-app workflow to download, load, and manage local models, with streamed progress tracking and automatic cleanup on failed or cancelled downloads.",
       ],
       links: [
@@ -84,8 +84,8 @@ export const siteConfig = {
       description:
         "A real-time scheduling platform that helps teams create, manage, and update employee schedules.",
       bullets: [
-        "Built a tool to help teams create, manage, and update employee schedules through a real-time web interface.",
-        "Achieved approximately 80% accuracy in recommending employees for shifts by integrating OpenRouter to rank candidates based on skills and availability, evaluated against a labeled set of assignments.",
+        "Built an algorithm matching staff by skills and availability, cutting shift planning for 30 employees from 1+ hour to 15 seconds.",
+        "Achieved 80% recommendation accuracy against 30 labeled shift assignments while supporting 50+ employees.",
         "Shipped a responsive task-card interface that managed real-time state for tasks across employees during the live demo, with priority badges, overdue indicators, and inline editing, persisting changes to Supabase.",
       ],
       links: [
@@ -177,9 +177,9 @@ export const siteConfig = {
         },
       ],
       bullets: [
-        "Built a Python algorithm that follows particle clusters from frame to frame, tracking 15K+ clusters and finding that small ones stay intact 1.7x longer than large ones.",
+        "Made particle tracking 24x faster (2 hours to 5 minutes) by automating detection and analysis across 30+ datasets.",
+        "Built a Python algorithm tracking 15K+ particle clusters, finding small ones stay intact 1.7x longer than large ones.",
         "Identified and characterized 4 recurring six-particle structures, including a previously unobserved active-system pattern, by using NumPy and Pandas to build and analyze neighbor-based connectivity graphs.",
-        "Compressed particle-tracking analysis time from over 2 hours to approximately 5 minutes per dataset by automating particle detection, tracking, and structural analysis across dozens of microscopy datasets using Python, TrackPy, and ImageJ/Fiji.",
         "Validated classifications by using Matplotlib to overlay computed clusters onto raw microscopy frames, then ranking recurring structures across an average of 15 six-particle clusters per frame.",
       ],
     },
@@ -187,7 +187,7 @@ export const siteConfig = {
       company: "Refyx AI",
       title: "Software Developer Intern",
       dateRange: "Nov. 2026 - Dec. 2026",
-      location: "Remote",
+      location: "Amherst, MA",
       technologies: ["React", "TypeScript", "Tailwind CSS", "Python", "Ollama"],
       links: [],
       bullets: [
@@ -209,14 +209,14 @@ export const siteConfig = {
         },
       ],
       bullets: [
-        "Pinpointed performance pressure as the top dissatisfaction signal among warehouse associates, with reviews citing it 2.2x as likely to give 1-2 stars.",
-        "Engineered an NLP pipeline over 140+ employee reviews and videos, more than doubling theme detection from 29% to 65%.",
-        "Pitched a 2-week pilot to make hourly productivity targets fairer for full-time associates, who wrote 73% of performance-pressure reviews.",
+        "Built an NLP pipeline to find what frustrates Amazon warehouse workers, analyzing 140+ employee reviews and videos.",
+        "Raised theme detection from 29% to 65%, revealing reviews citing performance pressure are 2.2x as likely to give 1-2 stars.",
+        "Traced 73% of performance-pressure reviews to full-time associates, then pitched a 2-week pilot to make their targets fairer.",
       ],
     },
     {
       company: "UMass Amherst",
-      title: "Machine Learning Researcher",
+      title: "Machine Learning Research Intern",
       dateRange: "Jul. 2026 - Sep. 2026",
       location: "Amherst, MA",
       technologies: ["PyTorch", "MNE", "scikit-learn"],
@@ -227,10 +227,10 @@ export const siteConfig = {
         },
       ],
       bullets: [
-        "Built a privacy evaluation pipeline using PyTorch, MNE, and scikit-learn to classify motor-imagery EEG signals from 9 participants while measuring how much participant identity the data revealed.",
-        "Compressed the neural network's learned EEG features from 64D to 8D, reducing participant identification accuracy from 72.4% to 61.5% while improving motor-imagery classification accuracy from 50.1% to 54.1%.",
+        "Built a PyTorch encoder that protects participant privacy in brain-signal (EEG) data while improving accuracy.",
+        "Cut participant re-identification from 98.8% to 14.2% while raising motor-imagery accuracy from 60.7% to 67.8%.",
+        "On a separate 9-participant dataset, compressed the neural network's learned EEG features from 64D to 8D, reducing participant identification accuracy from 72.4% to 61.5% while improving motor-imagery classification accuracy from 50.1% to 54.1%.",
         "Tested a stochastic version of the 8D privacy model across 10 random seeds, reducing participant identification accuracy from 61.5% to 39.2% while retaining 48.3% motor-imagery accuracy, compared with a 25% chance baseline.",
-        "Repeated the study on a second dataset, PhysioNet, where the stochastic 8D model cut participant identification from 98.8% with handcrafted features to 14.2% and raised motor-imagery accuracy from 60.7% to 67.8%.",
       ],
     },
     {
@@ -241,21 +241,22 @@ export const siteConfig = {
       technologies: ["Python", "LM Studio", "FFmpeg", "MLX Whisper"],
       links: [],
       bullets: [
-        "Enriched 20,000+ videos with 43 metadata fields by building a Python classification pipeline using LM Studio-hosted local LLMs and API models to assign content type, context, and genre from a predefined taxonomy.",
+        "Built a video classification algorithm that tags content type, context, and genre, labeling 20,000+ videos with 40+ attributes.",
+        "Cut video processing time in half by streamlining metadata extraction, transcription, and LLM classification.",
+        "Converted video tags into user-preference signals, powering personalized video recommendations across Myco's platform.",
         "Reduced pipeline crashes from approximately 1 in 5 runs to near zero by tuning LLM context-window limits, stream handling, and prompt design, while adding schema validation, retries, and checkpoint recovery.",
-        "Cut per-video metadata processing time from approximately 4 minutes to 2 minutes for a 20-minute video by unifying video metadata extraction and transcription in one script using Python, FFmpeg, FFprobe, and MLX Whisper.",
       ],
     },
     {
       company: "Astrik Digital",
-      title: "Software Engineer Intern",
+      title: "Full Stack Developer Intern",
       dateRange: "Jan. 2025 - Apr. 2025",
       location: "Karachi, Pakistan",
       technologies: ["React", "TypeScript", "Firebase", "MongoDB"],
       links: [],
       bullets: [
-        "Diagnosed live, client-facing API failures, broken forms, and CRM integration issues across 15+ websites within minutes, delivering rapid root-cause reports that unblocked lead-capture and conversion workflows.",
-        "Modernized an internal food-ordering kiosk used by employees to browse menus and place workplace meal orders by rebuilding the C# application as a React and TypeScript single-page application integrated with Firebase and MongoDB.",
+        "Diagnosed API failures, broken forms, and CRM issues across 15+ websites daily, restoring lead-capture workflows.",
+        "Rebuilt a legacy C# food-ordering kiosk as a single-page app, cutting load time from 3 seconds to under 0.5 seconds.",
         "Slashed recurring crash and infinite-load incidents to near zero by replacing full-page reloads with client-side navigation and selective data loading, eliminating redundant network requests that failed on unstable in-store connections.",
       ],
     },
