@@ -318,7 +318,7 @@ export const siteConfig = {
       school: "University of Massachusetts Amherst",
       degree:
         "Bachelor of Science in Computer Science, Commonwealth Honors College | GPA: 3.94/4.00",
-      dateRange: "Expected May 2029",
+      dateRange: "Expected May 2028",
       achievements: [
         "Honors: Chancellor's Award ($18,000/year merit scholarship), Dean's List every semester",
         "Relevant Coursework: Data Structures & Algorithms, Reasoning Under Uncertainty, Intro to Computation, Introduction to C Programming, Discrete Mathematics, Object-Oriented Programming, Linear Algebra, Multivariate Calculus",
