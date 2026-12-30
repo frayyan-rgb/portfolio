@@ -317,7 +317,7 @@ export const siteConfig = {
     {
       school: "University of Massachusetts Amherst",
       degree:
-        "Bachelor of Science in Computer Science, Commonwealth Honors College | GPA: 3.94/4.00",
+        "Bachelor of Science in Computer Science, Commonwealth Honors College | GPA: 3.96/4.00",
       dateRange: "Expected May 2028",
       achievements: [
         "Honors: Chancellor's Award ($18,000/year merit scholarship), Dean's List every semester",
